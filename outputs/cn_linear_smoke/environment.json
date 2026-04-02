@@ -1,0 +1,8 @@
+{
+  "grid_size": 40,
+  "arena_size": 1.0,
+  "bin_size": 0.025,
+  "num_positions": 1600,
+  "num_heading_bins": 24,
+  "max_step_m": 0.07375000000000001
+}
